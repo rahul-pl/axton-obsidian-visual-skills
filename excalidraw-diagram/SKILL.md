@@ -1,8 +1,8 @@
 ---
 name: excalidraw-diagram
-description: Generate Excalidraw diagrams from text content. Supports three output modes - Obsidian (.md), Standard (.excalidraw), and Animated (.excalidraw with animation order). Triggers on "Excalidraw", "画图", "流程图", "思维导图", "可视化", "diagram", "标准Excalidraw", "standard excalidraw", "Excalidraw动画", "动画图", "animate".
+description: Generate Excalidraw diagrams from text content. Supports three output modes - Obsidian (.md), Standard (.excalidraw), and Animated (.excalidraw with animation order). Optional image export (PNG/SVG). Triggers on "Excalidraw", "画图", "流程图", "思维导图", "可视化", "diagram", "标准Excalidraw", "standard excalidraw", "Excalidraw动画", "动画图", "animate", "导出图片", "export png", "export svg".
 metadata:
-  version: 1.2.0
+  version: 1.3.0
 ---
 
 # Excalidraw Diagram Generator
@@ -27,7 +27,10 @@ Create Excalidraw diagrams from text content with multiple output formats.
 4. Generate Excalidraw JSON (add animation order if Animated mode)
 5. Output in correct format based on mode
 6. **Automatically save to current working directory**
-7. Notify user with file path and usage instructions
+7. **If user requested image export** (触发词含"导出图片"/"export png"/"export svg"):
+   - Use Bash to call `npx -y bun excalidraw-diagram/scripts/excalidraw-export.ts -i <file> -o <output>`
+   - If script fails (dependency not installed), show graceful fallback message
+8. Notify user with file path and usage instructions
 
 ## Output Formats
 
@@ -113,6 +116,78 @@ tags: [excalidraw]
 3. 点击 Animate 预览，然后导出 SVG 或 WebM
 
 **文件扩展名**：`.excalidraw`
+
+---
+
+## Image Export (Optional)
+
+将 .excalidraw 文件导出为 PNG 或 SVG 图片。使用 Playwright 驱动真实浏览器渲染，确保导出效果与 excalidraw.com 完全一致（包括 CJK 手写字体）。
+
+**触发词**：`导出图片`、`export png`、`export svg`、`导出 PNG`、`导出 SVG`
+
+### Export Workflow
+
+1. 生成 .excalidraw 文件（Standard 或 Animated 模式）
+2. 调用导出脚本将 .excalidraw 转为 PNG/SVG
+3. 输出图片文件到同一目录
+
+### Export Command
+
+```bash
+npx -y bun excalidraw-diagram/scripts/excalidraw-export.ts \
+  -i <input.excalidraw> \
+  -o <output.png> \
+  [options]
+```
+
+| 参数 | 说明 | 默认值 |
+|------|------|--------|
+| `-i, --input` | 输入 .excalidraw 文件（必需） | - |
+| `-o, --output` | 输出文件路径（可选，自动从输入名生成） | `{input}.png` |
+| `-f, --format` | 输出格式：`png` 或 `svg` | `png` |
+| `-s, --scale` | 缩放倍数：`1`、`2`、`3` | `2` |
+| `-d, --dark` | 暗色模式 | off |
+| `-b, --background` | 包含背景色 | off（透明） |
+
+### Prerequisites
+
+导出功能需要额外安装（一次性）：
+
+```bash
+cd excalidraw-diagram/scripts && npm install
+npx playwright install firefox
+```
+
+### Graceful Fallback
+
+如果导出脚本不可用（未安装依赖），提示用户手动导出：
+1. 打开 https://excalidraw.com
+2. 导入 .excalidraw 文件
+3. 点击 Export 按钮手动导出
+
+### Example Output Messages
+
+**导出成功：**
+```
+Excalidraw 图已导出为图片！
+
+源文件：商业模式.relationship.excalidraw
+导出图片：商业模式.relationship.png (PNG, 2x)
+
+图片已保存到当前目录。
+```
+
+**依赖未安装时的降级提示：**
+```
+导出脚本依赖未安装，请手动导出：
+1. 打开 https://excalidraw.com
+2. 导入 商业模式.relationship.excalidraw
+3. 点击左上角菜单 → Export image
+
+或安装导出依赖（一次性）：
+  cd excalidraw-diagram/scripts && npm install
+  npx playwright install firefox
+```
 
 ---
 

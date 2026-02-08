@@ -1,0 +1,10 @@
+{
+  "name": "excalidraw-export-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Optional export scripts for excalidraw-diagram skill",
+  "dependencies": {
+    "excalidraw-brute-export-cli": "0.4.0"
+  }
+}
