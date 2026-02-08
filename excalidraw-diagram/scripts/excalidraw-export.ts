@@ -46,11 +46,15 @@ async function checkDependency(): Promise<boolean> {
 async function exportExcalidraw(opts: ExportOptions): Promise<void> {
   const cliPath = resolve(SCRIPTS_DIR, "node_modules/.bin/excalidraw-brute-export-cli");
 
+  // Resolve to absolute paths so cwd:SCRIPTS_DIR doesn't break relative paths
+  const absInput = resolve(opts.input);
+  const absOutput = resolve(opts.output);
+
   const args = [
     "-i",
-    opts.input,
+    absInput,
     "-o",
-    opts.output,
+    absOutput,
     "-f",
     opts.format,
     "-s",
