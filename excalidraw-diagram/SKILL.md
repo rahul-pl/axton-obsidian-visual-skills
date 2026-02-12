@@ -28,7 +28,8 @@ Create Excalidraw diagrams from text content with multiple output formats.
 5. Output in correct format based on mode
 6. **Automatically save to current working directory**
 7. **If user requested image export** (触发词含"导出图片"/"export png"/"export svg"):
-   - Use Bash to call `npx -y bun excalidraw-diagram/scripts/excalidraw-export.ts -i <file> -o <output>`
+   - Let `SKILL_DIR` = this skill's base directory (provided by "Base directory for this skill" at load time)
+   - Use Bash to call `npx -y bun "$SKILL_DIR/scripts/excalidraw-export.ts" -i <file> -o <output>`
    - If script fails (dependency not installed), show graceful fallback message
 8. Notify user with file path and usage instructions
 
@@ -133,8 +134,10 @@ tags: [excalidraw]
 
 ### Export Command
 
+Use `SKILL_DIR` (this skill's base directory) to construct absolute paths:
+
 ```bash
-npx -y bun excalidraw-diagram/scripts/excalidraw-export.ts \
+npx -y bun "$SKILL_DIR/scripts/excalidraw-export.ts" \
   -i <input.excalidraw> \
   -o <output.png> \
   [options]
@@ -154,7 +157,7 @@ npx -y bun excalidraw-diagram/scripts/excalidraw-export.ts \
 导出功能需要额外安装（一次性）：
 
 ```bash
-cd excalidraw-diagram/scripts && npm install
+cd "$SKILL_DIR/scripts" && npm install
 npx playwright install firefox
 ```
 
@@ -185,7 +188,7 @@ Excalidraw 图已导出为图片！
 3. 点击左上角菜单 → Export image
 
 或安装导出依赖（一次性）：
-  cd excalidraw-diagram/scripts && npm install
+  cd "$SKILL_DIR/scripts" && npm install
   npx playwright install firefox
 ```
 

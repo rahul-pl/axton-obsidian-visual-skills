@@ -23,5 +23,13 @@ node_modules/
 # Private dev log
 DEVLOG.md
 
+# Export test artifacts (root-level generated files)
+/*.excalidraw
+/*.png
+**/test-fixtures/*.png
+
+# Duplicate lock files
+package-lock 2.json
+
 # Project rules (private)
 CLAUDE.md
