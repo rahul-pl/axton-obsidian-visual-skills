@@ -101,9 +101,17 @@ async function exportWithPlaywright(opts: ExportOptions): Promise<void> {
       console.log("  File loaded via hamburger menu.");
     }
 
-    // Dismiss any remaining overlays
+    // Dismiss any remaining overlays (Escape alone is unreliable since ~Feb 2026)
     await page.keyboard.press("Escape");
-    await page.waitForTimeout(500);
+    await page.waitForTimeout(300);
+    await page.evaluate(() => {
+      document
+        .querySelectorAll(
+          ".Modal__background, .modal-overlay, .excalidraw-modal-container .Modal"
+        )
+        .forEach((el) => el.remove());
+    });
+    await page.waitForTimeout(300);
 
     // Open the main menu and click Export
     console.log("  Opening export dialog...");
@@ -191,24 +199,75 @@ async function exportWithPlaywright(opts: ExportOptions): Promise<void> {
 
     await page.waitForTimeout(500);
 
-    // Select format and trigger download
+    // Select format and trigger export
     const formatLabel =
       opts.format === "svg" ? "Export to SVG" : "Export to PNG";
     console.log(
       `  Exporting ${formatLabel} (scale: ${opts.scale}x, dark: ${opts.darkMode}, bg: ${opts.background})...`
     );
 
-    const downloadPromise = page.waitForEvent("download", {
-      timeout: opts.timeout,
+    // Intercept File System Access API (showSaveFilePicker) so we can capture
+    // the exported blob even when the browser uses the native file-save dialog
+    // instead of a traditional download event. Firefox doesn't support
+    // showSaveFilePicker at all, so the download event path is the fallback.
+    await page.evaluate(() => {
+      (window as any).__exportedBlob = null;
+      if (typeof (window as any).showSaveFilePicker === "function") {
+        (window as any).showSaveFilePicker = async () => ({
+          createWritable: async () => ({
+            write: async (data: any) => {
+              (window as any).__exportedBlob = data;
+            },
+            close: async () => {},
+          }),
+        });
+      }
     });
+
     const formatBtn = page.locator(
       `button[aria-label="${formatLabel}"]`
     );
+
+    // Race: download event (Firefox) vs intercepted blob (Chromium / new Excalidraw)
+    const downloadPromise = page
+      .waitForEvent("download", { timeout: opts.timeout })
+      .catch(() => null);
+
     await formatBtn.click({ timeout: opts.timeout });
 
     const download = await downloadPromise;
-    await download.saveAs(absOutput);
-    console.log(`  Download saved.`);
+
+    if (download) {
+      // Traditional download event fired (Firefox path)
+      await download.saveAs(absOutput);
+      console.log(`  Download saved (via download event).`);
+    } else {
+      // Check for intercepted blob from showSaveFilePicker
+      await page.waitForTimeout(3000);
+      const hasBlob = await page.evaluate(
+        () => (window as any).__exportedBlob !== null
+      );
+      if (hasBlob) {
+        const base64 = await page.evaluate(async () => {
+          const blob: Blob = (window as any).__exportedBlob;
+          const buf = await blob.arrayBuffer();
+          const bytes = new Uint8Array(buf);
+          let binary = "";
+          for (let i = 0; i < bytes.length; i++) {
+            binary += String.fromCharCode(bytes[i]);
+          }
+          return btoa(binary);
+        });
+        const { writeFile } = await import("node:fs/promises");
+        await writeFile(absOutput, Buffer.from(base64, "base64"));
+        console.log(`  Download saved (via blob intercept).`);
+      } else {
+        throw new Error(
+          "Export failed: neither download event nor blob intercept captured the file. " +
+            "Excalidraw UI may have changed."
+        );
+      }
+    }
   } finally {
     await browser.close();
   }
