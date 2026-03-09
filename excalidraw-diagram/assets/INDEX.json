@@ -1,0 +1,1449 @@
+{
+  "apple-devices": {
+    "file": "apple-devices.excalidrawlib",
+    "format_version": 1,
+    "item_count": 13,
+    "items": [
+      {
+        "index": 0,
+        "element_count": 6,
+        "element_types": [
+          "rectangle",
+          "draw",
+          "text"
+        ],
+        "texts": [
+          "10:47",
+          "iPhone 11/X"
+        ],
+        "approx_size": "373x809"
+      },
+      {
+        "index": 1,
+        "element_count": 6,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "10:47",
+          "iPhone 8+"
+        ],
+        "approx_size": "413x734"
+      },
+      {
+        "index": 2,
+        "element_count": 6,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "10:47",
+          "iPhone 8"
+        ],
+        "approx_size": "373x668"
+      },
+      {
+        "index": 3,
+        "element_count": 6,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "10:47",
+          "iPhone SE"
+        ],
+        "approx_size": "322x564"
+      },
+      {
+        "index": 4,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "Apple\nWatch\n38"
+        ],
+        "approx_size": "135x170"
+      },
+      {
+        "index": 5,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "Apple\nWatch\n40"
+        ],
+        "approx_size": "164x197"
+      },
+      {
+        "index": 6,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "Apple\nWatch\n42"
+        ],
+        "approx_size": "154x196"
+      },
+      {
+        "index": 7,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "Apple\nWatch\n44"
+        ],
+        "approx_size": "185x227"
+      },
+      {
+        "index": 8,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "iPad Mini/Air"
+        ],
+        "approx_size": "1024x768"
+      },
+      {
+        "index": 9,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "iPad Pro 10.5\""
+        ],
+        "approx_size": "1114x832"
+      },
+      {
+        "index": 10,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "iPad Pro 11\""
+        ],
+        "approx_size": "1194x832"
+      },
+      {
+        "index": 11,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "iPad Pro 12.9\""
+        ],
+        "approx_size": "1364x1022"
+      },
+      {
+        "index": 12,
+        "element_count": 6,
+        "element_types": [
+          "rectangle",
+          "draw",
+          "text"
+        ],
+        "texts": [
+          "10:47",
+          "iPhone 11 Pro Max"
+        ],
+        "approx_size": "417x895"
+      }
+    ]
+  },
+  "computers": {
+    "file": "computers.excalidrawlib",
+    "format_version": 1,
+    "item_count": 4,
+    "items": [
+      {
+        "index": 0,
+        "element_count": 60,
+        "element_types": [
+          "rectangle",
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "247x121"
+      },
+      {
+        "index": 1,
+        "element_count": 31,
+        "element_types": [
+          "line",
+          "rectangle"
+        ],
+        "texts": [],
+        "approx_size": "162x164"
+      },
+      {
+        "index": 2,
+        "element_count": 28,
+        "element_types": [
+          "rectangle",
+          "line"
+        ],
+        "texts": [],
+        "approx_size": "139x128"
+      },
+      {
+        "index": 3,
+        "element_count": 6,
+        "element_types": [
+          "rectangle",
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "76x156"
+      }
+    ]
+  },
+  "data-science": {
+    "file": "data-science.excalidrawlib",
+    "format_version": 1,
+    "item_count": 7,
+    "items": [
+      {
+        "index": 0,
+        "element_count": 9,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "pandas"
+        ],
+        "approx_size": "800x299"
+      },
+      {
+        "index": 1,
+        "element_count": 5,
+        "element_types": [
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Airflow"
+        ],
+        "approx_size": "793x291"
+      },
+      {
+        "index": 2,
+        "element_count": 4,
+        "element_types": [
+          "text",
+          "ellipse"
+        ],
+        "texts": [
+          "Scikit",
+          "learn"
+        ],
+        "approx_size": "783x358"
+      },
+      {
+        "index": 3,
+        "element_count": 4,
+        "element_types": [
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Tensor",
+          "Flow"
+        ],
+        "approx_size": "705x671"
+      },
+      {
+        "index": 4,
+        "element_count": 3,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "K",
+          "Keras"
+        ],
+        "approx_size": "795x233"
+      },
+      {
+        "index": 5,
+        "element_count": 6,
+        "element_types": [
+          "text",
+          "ellipse"
+        ],
+        "texts": [
+          "Jupyter"
+        ],
+        "approx_size": "678x819"
+      },
+      {
+        "index": 6,
+        "element_count": 10,
+        "element_types": [
+          "diamond",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "NumPy"
+        ],
+        "approx_size": "782x278"
+      }
+    ]
+  },
+  "lo-fi-wireframing": {
+    "file": "lo-fi-wireframing.excalidrawlib",
+    "format_version": 1,
+    "item_count": 23,
+    "items": [
+      {
+        "index": 0,
+        "element_count": 17,
+        "element_types": [
+          "text",
+          "line",
+          "rectangle"
+        ],
+        "texts": [
+          "Buttons",
+          "Default",
+          "Primary",
+          "Default",
+          "Default"
+        ],
+        "approx_size": "285x355"
+      },
+      {
+        "index": 1,
+        "element_count": 18,
+        "element_types": [
+          "ellipse",
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Input Field Text",
+          "Label",
+          "Message",
+          "Input Field Text",
+          "Label"
+        ],
+        "approx_size": "277x363"
+      },
+      {
+        "index": 2,
+        "element_count": 9,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Option 1",
+          "Option 2",
+          "Option 3",
+          "Dropdown",
+          "Dropdown"
+        ],
+        "approx_size": "163x223"
+      },
+      {
+        "index": 3,
+        "element_count": 19,
+        "element_types": [
+          "text",
+          "rectangle",
+          "draw",
+          "ellipse",
+          "line"
+        ],
+        "texts": [
+          "Item moved to \"General\" folder",
+          "i",
+          "!",
+          "Action completed successfully.",
+          "An error has occured."
+        ],
+        "approx_size": "321x262"
+      },
+      {
+        "index": 4,
+        "element_count": 30,
+        "element_types": [
+          "text",
+          "rectangle",
+          "draw",
+          "ellipse",
+          "line"
+        ],
+        "texts": [
+          "Checkboxes",
+          "Place your copy here",
+          "Place your copy here",
+          "Radio buttons",
+          "Place your copy here"
+        ],
+        "approx_size": "460x358"
+      },
+      {
+        "index": 5,
+        "element_count": 9,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Label",
+          "Label",
+          "Tags"
+        ],
+        "approx_size": "188x124"
+      },
+      {
+        "index": 6,
+        "element_count": 17,
+        "element_types": [
+          "ellipse",
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "Default",
+          "Success",
+          "Warning",
+          "Error",
+          "4"
+        ],
+        "approx_size": "408x162"
+      },
+      {
+        "index": 7,
+        "element_count": 7,
+        "element_types": [
+          "text",
+          "rectangle"
+        ],
+        "texts": [
+          "Parent/Child",
+          "Parent/Child/Child",
+          "Parent/Child/Child/Child",
+          "Breadcrumbs"
+        ],
+        "approx_size": "197x191"
+      },
+      {
+        "index": 8,
+        "element_count": 14,
+        "element_types": [
+          "text",
+          "arrow",
+          "line",
+          "rectangle"
+        ],
+        "texts": [
+          "Charts"
+        ],
+        "approx_size": "213x443"
+      },
+      {
+        "index": 9,
+        "element_count": 61,
+        "element_types": [
+          "text",
+          "rectangle",
+          "draw",
+          "ellipse",
+          "line"
+        ],
+        "texts": [
+          "!",
+          "Icons"
+        ],
+        "approx_size": "380x264"
+      },
+      {
+        "index": 10,
+        "element_count": 8,
+        "element_types": [
+          "text",
+          "rectangle",
+          "draw",
+          "ellipse",
+          "line"
+        ],
+        "texts": [
+          "Images"
+        ],
+        "approx_size": "409x411"
+      },
+      {
+        "index": 11,
+        "element_count": 3,
+        "element_types": [
+          "text"
+        ],
+        "texts": [
+          "Title Text",
+          "Body Text",
+          "Subtitle Text"
+        ],
+        "approx_size": "337x169"
+      },
+      {
+        "index": 12,
+        "element_count": 8,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "(Title)",
+          "(Body Text)",
+          "Placeholder",
+          "text"
+        ],
+        "approx_size": "454x255"
+      },
+      {
+        "index": 13,
+        "element_count": 9,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Get started",
+          "Header"
+        ],
+        "approx_size": "772x316"
+      },
+      {
+        "index": 14,
+        "element_count": 11,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Read more",
+          "Card"
+        ],
+        "approx_size": "268x411"
+      },
+      {
+        "index": 15,
+        "element_count": 19,
+        "element_types": [
+          "line",
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "Item 1",
+          "Item 2",
+          "Item 3",
+          "Header",
+          "Item 1"
+        ],
+        "approx_size": "481x309"
+      },
+      {
+        "index": 16,
+        "element_count": 7,
+        "element_types": [
+          "text",
+          "line"
+        ],
+        "texts": [
+          "Active",
+          "Default",
+          "Default",
+          "Default",
+          "Tabs"
+        ],
+        "approx_size": "407x202"
+      },
+      {
+        "index": 17,
+        "element_count": 5,
+        "element_types": [
+          "text",
+          "rectangle",
+          "line",
+          "ellipse"
+        ],
+        "texts": [
+          "Search here...",
+          "Search"
+        ],
+        "approx_size": "304x147"
+      },
+      {
+        "index": 18,
+        "element_count": 11,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Active Item",
+          "Default Item",
+          "Default Item",
+          "Default Item",
+          "Nested Item"
+        ],
+        "approx_size": "244x605"
+      },
+      {
+        "index": 19,
+        "element_count": 8,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Headline Text",
+          "Subtitle text can be a bit longer",
+          "Primary",
+          "Hero"
+        ],
+        "approx_size": "1063x761"
+      },
+      {
+        "index": 20,
+        "element_count": 2,
+        "element_types": [
+          "text",
+          "rectangle"
+        ],
+        "texts": [
+          "Phone"
+        ],
+        "approx_size": "267x635"
+      },
+      {
+        "index": 21,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "Desktop"
+        ],
+        "approx_size": "1147x869"
+      },
+      {
+        "index": 22,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "Tablet"
+        ],
+        "approx_size": "780x634"
+      }
+    ]
+  },
+  "network-topology": {
+    "file": "network-topology.excalidrawlib",
+    "format_version": 2,
+    "item_count": 10,
+    "items": [
+      {
+        "index": 0,
+        "element_count": 11,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "73x91"
+      },
+      {
+        "index": 1,
+        "element_count": 14,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "83x93"
+      },
+      {
+        "index": 2,
+        "element_count": 8,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "63x84"
+      },
+      {
+        "index": 3,
+        "element_count": 6,
+        "element_types": [
+          "text",
+          "rectangle",
+          "line",
+          "ellipse"
+        ],
+        "texts": [
+          "VPN"
+        ],
+        "approx_size": "228x37"
+      },
+      {
+        "index": 4,
+        "element_count": 20,
+        "element_types": [
+          "line"
+        ],
+        "texts": [],
+        "approx_size": "53x154"
+      },
+      {
+        "index": 5,
+        "element_count": 16,
+        "element_types": [
+          "rectangle",
+          "line"
+        ],
+        "texts": [],
+        "approx_size": "69x107"
+      },
+      {
+        "index": 6,
+        "element_count": 8,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "78x77"
+      },
+      {
+        "index": 7,
+        "element_count": 5,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "81x78"
+      },
+      {
+        "index": 8,
+        "element_count": 6,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "71x60"
+      },
+      {
+        "index": 9,
+        "element_count": 5,
+        "element_types": [
+          "rectangle"
+        ],
+        "texts": [],
+        "approx_size": "68x52"
+      }
+    ]
+  },
+  "software-architecture": {
+    "file": "software-architecture.excalidrawlib",
+    "format_version": 1,
+    "item_count": 7,
+    "items": [
+      {
+        "index": 0,
+        "element_count": 1,
+        "element_types": [
+          "line"
+        ],
+        "texts": [],
+        "approx_size": "116x103"
+      },
+      {
+        "index": 1,
+        "element_count": 7,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "90x165"
+      },
+      {
+        "index": 2,
+        "element_count": 4,
+        "element_types": [
+          "diamond"
+        ],
+        "texts": [],
+        "approx_size": "112x70"
+      },
+      {
+        "index": 3,
+        "element_count": 4,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "143x154"
+      },
+      {
+        "index": 4,
+        "element_count": 9,
+        "element_types": [
+          "rectangle",
+          "draw"
+        ],
+        "texts": [],
+        "approx_size": "87x122"
+      },
+      {
+        "index": 5,
+        "element_count": 11,
+        "element_types": [
+          "rectangle",
+          "line",
+          "draw",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "128x76"
+      },
+      {
+        "index": 6,
+        "element_count": 5,
+        "element_types": [
+          "rectangle",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "70x108"
+      }
+    ]
+  },
+  "stick-figures-collaboration": {
+    "file": "stick-figures-collaboration.excalidrawlib",
+    "format_version": 2,
+    "item_count": 6,
+    "items": [
+      {
+        "index": 0,
+        "element_count": 34,
+        "element_types": [
+          "line",
+          "freedraw",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "387x266"
+      },
+      {
+        "index": 1,
+        "element_count": 32,
+        "element_types": [
+          "line",
+          "freedraw",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "333x236"
+      },
+      {
+        "index": 2,
+        "element_count": 35,
+        "element_types": [
+          "line",
+          "freedraw",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "324x223"
+      },
+      {
+        "index": 3,
+        "element_count": 29,
+        "element_types": [
+          "line",
+          "freedraw",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "476x271"
+      },
+      {
+        "index": 4,
+        "element_count": 37,
+        "element_types": [
+          "line",
+          "freedraw",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "395x327"
+      },
+      {
+        "index": 5,
+        "element_count": 41,
+        "element_types": [
+          "line",
+          "freedraw",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "452x261"
+      }
+    ]
+  },
+  "stick-figures": {
+    "file": "stick-figures.excalidrawlib",
+    "format_version": 2,
+    "item_count": 9,
+    "items": [
+      {
+        "index": 0,
+        "element_count": 6,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "64x152"
+      },
+      {
+        "index": 1,
+        "element_count": 12,
+        "element_types": [
+          "line",
+          "rectangle",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "82x159"
+      },
+      {
+        "index": 2,
+        "element_count": 9,
+        "element_types": [
+          "line",
+          "rectangle",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "95x153"
+      },
+      {
+        "index": 3,
+        "element_count": 8,
+        "element_types": [
+          "line",
+          "rectangle",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "82x163"
+      },
+      {
+        "index": 4,
+        "element_count": 17,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "104x233"
+      },
+      {
+        "index": 5,
+        "element_count": 8,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "42x77"
+      },
+      {
+        "index": 6,
+        "element_count": 6,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "80x154"
+      },
+      {
+        "index": 7,
+        "element_count": 7,
+        "element_types": [
+          "text",
+          "line",
+          "ellipse"
+        ],
+        "texts": [
+          "｡◕‿◕｡"
+        ],
+        "approx_size": "64x152"
+      },
+      {
+        "index": 8,
+        "element_count": 7,
+        "element_types": [
+          "text",
+          "line",
+          "ellipse"
+        ],
+        "texts": [
+          "ಠ_ಠ"
+        ],
+        "approx_size": "64x152"
+      }
+    ]
+  },
+  "system-design": {
+    "file": "system-design.excalidrawlib",
+    "format_version": 1,
+    "item_count": 8,
+    "items": [
+      {
+        "index": 0,
+        "element_count": 64,
+        "element_types": [
+          "diamond",
+          "text",
+          "freedraw",
+          "rectangle",
+          "ellipse",
+          "line"
+        ],
+        "texts": [
+          "Steps",
+          "👣",
+          "Intro",
+          "You are here",
+          "<-"
+        ],
+        "approx_size": "453x502"
+      },
+      {
+        "index": 1,
+        "element_count": 25,
+        "element_types": [
+          "text",
+          "rectangle",
+          "ellipse",
+          "arrow",
+          "line"
+        ],
+        "texts": [
+          "Flow",
+          "🌊",
+          "Text\n\nEmoji",
+          "boxes for\nvisual storytelling\ndrop-in & re-arrange",
+          "split up areas"
+        ],
+        "approx_size": "445x502"
+      },
+      {
+        "index": 2,
+        "element_count": 5,
+        "element_types": [
+          "text",
+          "rectangle"
+        ],
+        "texts": [
+          "💬",
+          "Please, jump in anytime",
+          "or with \na text box",
+          "with words"
+        ],
+        "approx_size": "335x117"
+      },
+      {
+        "index": 3,
+        "element_count": 18,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "Table label",
+          "____",
+          "____",
+          "____",
+          "____"
+        ],
+        "approx_size": "460x253"
+      },
+      {
+        "index": 4,
+        "element_count": 5,
+        "element_types": [
+          "ellipse",
+          "text",
+          "line",
+          "rectangle"
+        ],
+        "texts": [
+          "Separator"
+        ],
+        "approx_size": "545x145"
+      },
+      {
+        "index": 5,
+        "element_count": 38,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "〈〉",
+          "〈〉",
+          "1.",
+          "____________________",
+          "______\n_______\n_____"
+        ],
+        "approx_size": "1473x1036"
+      },
+      {
+        "index": 6,
+        "element_count": 37,
+        "element_types": [
+          "text",
+          "rectangle",
+          "ellipse",
+          "arrow",
+          "line"
+        ],
+        "texts": [
+          "DB",
+          "User",
+          "API \nservice",
+          "sends ___",
+          "error ___"
+        ],
+        "approx_size": "1643x935"
+      },
+      {
+        "index": 7,
+        "element_count": 3,
+        "element_types": [
+          "text",
+          "ellipse"
+        ],
+        "texts": [
+          "A"
+        ],
+        "approx_size": "142x144"
+      }
+    ]
+  },
+  "universal-ui-kit": {
+    "file": "universal-ui-kit.excalidrawlib",
+    "format_version": 2,
+    "item_count": 22,
+    "items": [
+      {
+        "index": 0,
+        "element_count": 2,
+        "element_types": [
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Tooltip"
+        ],
+        "approx_size": "91x40"
+      },
+      {
+        "index": 1,
+        "element_count": 3,
+        "element_types": [
+          "text",
+          "line",
+          "ellipse"
+        ],
+        "texts": [
+          "65%"
+        ],
+        "approx_size": "129x108"
+      },
+      {
+        "index": 2,
+        "element_count": 3,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "133x137"
+      },
+      {
+        "index": 3,
+        "element_count": 2,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "100x49"
+      },
+      {
+        "index": 4,
+        "element_count": 2,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "354x354"
+      },
+      {
+        "index": 5,
+        "element_count": 4,
+        "element_types": [
+          "line"
+        ],
+        "texts": [],
+        "approx_size": "448x584"
+      },
+      {
+        "index": 6,
+        "element_count": 6,
+        "element_types": [
+          "line",
+          "rectangle"
+        ],
+        "texts": [],
+        "approx_size": "448x361"
+      },
+      {
+        "index": 7,
+        "element_count": 54,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "December 2022",
+          "s",
+          "M",
+          "T",
+          "W"
+        ],
+        "approx_size": "586x293"
+      },
+      {
+        "index": 8,
+        "element_count": 4,
+        "element_types": [
+          "text",
+          "rectangle",
+          "line",
+          "ellipse"
+        ],
+        "texts": [
+          "Search"
+        ],
+        "approx_size": "276x43"
+      },
+      {
+        "index": 9,
+        "element_count": 2,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "341x30"
+      },
+      {
+        "index": 10,
+        "element_count": 7,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Yes",
+          "No",
+          "Alert",
+          "Alert Text Desription"
+        ],
+        "approx_size": "406x268"
+      },
+      {
+        "index": 11,
+        "element_count": 6,
+        "element_types": [
+          "rectangle",
+          "line"
+        ],
+        "texts": [],
+        "approx_size": "542x545"
+      },
+      {
+        "index": 12,
+        "element_count": 6,
+        "element_types": [
+          "rectangle",
+          "line"
+        ],
+        "texts": [],
+        "approx_size": "37x545"
+      },
+      {
+        "index": 13,
+        "element_count": 2,
+        "element_types": [
+          "rectangle"
+        ],
+        "texts": [],
+        "approx_size": "367x43"
+      },
+      {
+        "index": 14,
+        "element_count": 2,
+        "element_types": [
+          "line",
+          "ellipse"
+        ],
+        "texts": [],
+        "approx_size": "85x49"
+      },
+      {
+        "index": 15,
+        "element_count": 5,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "256"
+        ],
+        "approx_size": "276x44"
+      },
+      {
+        "index": 16,
+        "element_count": 10,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "dd/mm/yy"
+        ],
+        "approx_size": "276x44"
+      },
+      {
+        "index": 17,
+        "element_count": 4,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Combo Box"
+        ],
+        "approx_size": "283x45"
+      },
+      {
+        "index": 18,
+        "element_count": 3,
+        "element_types": [
+          "rectangle",
+          "line",
+          "text"
+        ],
+        "texts": [
+          "Checkbox"
+        ],
+        "approx_size": "135x30"
+      },
+      {
+        "index": 19,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "Checkbox"
+        ],
+        "approx_size": "135x30"
+      },
+      {
+        "index": 20,
+        "element_count": 6,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "One",
+          "Two",
+          "Three"
+        ],
+        "approx_size": "511x46"
+      },
+      {
+        "index": 21,
+        "element_count": 2,
+        "element_types": [
+          "rectangle",
+          "text"
+        ],
+        "texts": [
+          "Button"
+        ],
+        "approx_size": "170x45"
+      }
+    ]
+  }
+}
