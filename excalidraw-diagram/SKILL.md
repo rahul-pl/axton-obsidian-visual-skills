@@ -470,6 +470,7 @@ See [references/excalidraw-schema.md](references/excalidraw-schema.md) for all e
 - 垂直箭头：中间点向左或右偏移 20-40px
 - 斜线箭头：中间点沿弧线方向偏移 30-60px
 - `roundness: { "type": 2 }` 配合多点可产生更平滑的曲线
+- **箭头起止点必须在图标/形状的边缘**，不能从中心穿过。计算时用图标的 bounding box 边缘坐标作为起止点，避免箭头线条与图标重叠
 
 ## Common Mistakes to Avoid
 
@@ -479,6 +480,7 @@ See [references/excalidraw-schema.md](references/excalidraw-schema.md) for all e
 - **标题没有居中于图表** — 标题应居中于下方图表的整体宽度，不是固定在 x=0
 - **箭头标签溢出** — 长文字标签（如 "ATP + NADPH"）会超出短箭头。保持标签简短或加大箭头长度
 - **直线箭头** — 不要用只有 2 个点的直线箭头。加中间控制点产生曲线弧度，参见 Arrow 元素章节
+- **箭头穿过图标** — 箭头的起止点要放在图标/形状的边缘，不能从中心出发穿过图标身体。先算出图标的 bounding box，从边缘坐标开始画箭头
 - **对比度不够** — 浅色文字在白底上几乎不可见。文字颜色不低于 `#757575`，有色文字用深色变体
 - **字号太小** — 低于 14px 在正常缩放下不可读，正文最小 16px
 
