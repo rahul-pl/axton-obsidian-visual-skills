@@ -437,6 +437,40 @@ See [references/excalidraw-schema.md](references/excalidraw-schema.md) for all e
 "files": {}
 ```
 
+### Arrow 元素
+
+箭头需要额外属性：
+```json
+{
+  "type": "arrow",
+  "points": [[0, 0], [30, 100], [0, 200]],
+  "startBinding": null,
+  "endBinding": null,
+  "startArrowhead": null,
+  "endArrowhead": "arrow",
+  "lastCommittedPoint": null
+}
+```
+
+**优先使用曲线箭头**：直线箭头（2 个点）显得单调死板。加入中间控制点可产生自然的手绘弧度，大幅提升美观度。
+
+```json
+// ❌ 直线箭头（2点）— 生硬
+"points": [[0, 0], [0, 200]]
+
+// ✅ 曲线箭头（3点）— 自然弧度
+"points": [[0, 0], [30, 100], [0, 200]]
+
+// ✅ 分叉箭头（向左下方）— 有弧度
+"points": [[0, 0], [-60, 80], [-200, 160]]
+```
+
+曲线箭头规则：
+- 中间点偏移量 = 箭头总长度的 10-20%，方向垂直于起止连线
+- 垂直箭头：中间点向左或右偏移 20-40px
+- 斜线箭头：中间点沿弧线方向偏移 30-60px
+- `roundness: { "type": 2 }` 配合多点可产生更平滑的曲线
+
 ## Common Mistakes to Avoid
 
 - **文字偏移** — 独立 text 元素的 `x` 是左边缘，不是中心。必须用居中公式手动计算，否则文字会偏到一边
@@ -444,6 +478,7 @@ See [references/excalidraw-schema.md](references/excalidraw-schema.md) for all e
 - **画布留白不足** — 内容不要贴着画布边缘。在四周留 50-80px 的 padding
 - **标题没有居中于图表** — 标题应居中于下方图表的整体宽度，不是固定在 x=0
 - **箭头标签溢出** — 长文字标签（如 "ATP + NADPH"）会超出短箭头。保持标签简短或加大箭头长度
+- **直线箭头** — 不要用只有 2 个点的直线箭头。加中间控制点产生曲线弧度，参见 Arrow 元素章节
 - **对比度不够** — 浅色文字在白底上几乎不可见。文字颜色不低于 `#757575`，有色文字用深色变体
 - **字号太小** — 低于 14px 在正常缩放下不可读，正文最小 16px
 
