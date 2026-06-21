@@ -1,6 +1,10 @@
 ---
 name: obsidian-canvas-creator
-description: Create Obsidian Canvas files from text content, supporting both MindMap and freeform layouts. Use this skill when users want to visualize content as an interactive canvas, create mind maps, or organize information spatially in Obsidian format.
+description: Create Obsidian Canvas files from text. Triggers on "Obsidian Canvas", "canvas", "mind map".
+metadata:
+  layer: capability
+  domains: [visual]
+  maturity: core
 ---
 
 # Obsidian Canvas Creator

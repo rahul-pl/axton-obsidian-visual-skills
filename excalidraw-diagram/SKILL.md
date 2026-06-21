@@ -1,8 +1,11 @@
 ---
 name: excalidraw-diagram
-description: Generate Excalidraw diagrams from text content. Supports three output modes - Obsidian (.md), Standard (.excalidraw), and Animated (.excalidraw with animation order). Optional image export (PNG/SVG). Triggers on "Excalidraw", "画图", "流程图", "思维导图", "可视化", "diagram", "标准Excalidraw", "standard excalidraw", "Excalidraw动画", "动画图", "animate", "导出图片", "export png", "export svg".
+description: Generate Excalidraw diagrams from text. Triggers on "Excalidraw", "画图", "思维导图", "可视化", "diagram", "animate".
 metadata:
   version: 1.3.0
+  layer: capability
+  domains: [visual]
+  maturity: core
 ---
 
 # Excalidraw Diagram Generator

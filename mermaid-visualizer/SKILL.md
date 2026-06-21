@@ -1,6 +1,10 @@
 ---
 name: mermaid-visualizer
-description: Transform text content into professional Mermaid diagrams for presentations and documentation. Use when users ask to visualize concepts, create flowcharts, or make diagrams from text. Supports process flows, system architectures, comparisons, mindmaps, and more with built-in syntax error prevention.
+description: Generate Mermaid diagrams from text. Triggers on "Mermaid", "flowchart", "流程图", "架构图", "diagram".
+metadata:
+  layer: capability
+  domains: [visual]
+  maturity: core
 ---
 
 # Mermaid Visualizer
